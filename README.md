@@ -1,19 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,35:1D4ED8,70:512BD4,100:7C3AED&height=240&section=header&text=DevAyomide&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend-Developer%20%7C%20React%20%7C%20Next.js%20%7C%20Flutter&descAlignY=58&descSize=18" width="100%" />
-
-# Dev Ayomide
-### Frontend Developer | React | Next.js | Flutter
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:062A1F,50:0B3D2E,100:10B981&height=220&section=header&text=Dev%20Ayomide&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Frontend-Developer%20%7C%20React%20%7C%20Next.js%20%7C%20Flutter&descSize=18&descAlignY=60&descColor=b8f5d8&animation=twinkling" width="100%" alt="Dev_Ayomide"/>
 
 <p>
   I design and build clean, high-performing interfaces for web and product dashboards — from marketing sites to full admin experiences.
 </p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Habeebullah%20Owoyemi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/habeebullah-owoyemi001)
-[![Email](https://img.shields.io/badge/Email-habeebullahayomide20@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:habeebullahayomide20@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-DevAyomide-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ayomide16102009)
-
-</div>
+<a href="https://coming-soon"><img src="https://img.shields.io/badge/Portfolio-dev__ayomide-10B981?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=062A1F"/></a>
+<a href="https://linkedin.com/in/dev-ayomide0"><img src="https://img.shields.io/badge/LinkedIn-habeebullah--owoyemi-10B981?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=062A1F"/></a>
+<a href="https://x.com/HAyomide27423"><img src="https://img.shields.io/badge/X-@dev__ayomide-10B981?style=for-the-badge&logo=x&logoColor=white&labelColor=062A1F"/></a>
+<a href="mailto:habeebullahayomide20@gmail.com"><img src="https://img.shields.io/badge/Email-habeebullahayomide20@gmail.com-10B981?style=for-the-badge&logo=gmail&logoColor=white&labelColor=062A1F"/></a>
 
 ---
 
@@ -47,26 +43,21 @@ I especially enjoy taking a brand and making it feel complete — layout, spacin
 
 ---
 
-## Core Stack
+## 🛠️ Tech Stack
 
-### Frontend
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+<div align="center">
 
-### Mobile
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+**Languages & Runtimes**<br/>
+<img src="https://skillicons.dev/icons?i=html,css,javascript,typescript&theme=dark" />
 
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+**Frontend Farmeworks**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,bootstrap&theme=dark" />
+
+**Cloud · DevOps · Tooling**<br/>
+<img src="https://skillicons.dev/icons?i=netlify,vercel,git&theme=dark" />
+
+**Now Learning**<br/>
+<img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" />
 
 ---
 
