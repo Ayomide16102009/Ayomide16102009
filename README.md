@@ -13,7 +13,7 @@
 
 ---
 
-## About Me
+## 👩‍💻 About Me
 
 I'm a frontend developer focused on turning product ideas into polished, usable interfaces.
 
@@ -28,7 +28,7 @@ I especially enjoy taking a brand and making it feel complete — layout, spacin
 
 ---
 
-## Recruiter Snapshot
+## 🕵️‍♂️ Recruiter Snapshot
 
 <div align="center">
 
@@ -61,57 +61,74 @@ I especially enjoy taking a brand and making it feel complete — layout, spacin
 
 ---
 
-## Featured Projects
+## 🏗️ Featured Projects
 
-### FreshFold Laundry
-[![Repo](https://img.shields.io/badge/Repository-Open-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/Ayomide16102009/laundary_System)
-[![Stack](https://img.shields.io/badge/Stack-Frontend%20System%20%7C%20MVC--ready-2563EB?style=flat-square)](https://github.com/Ayomide16102009/laundary_System)
-A full frontend system for a laundry and dry-cleaning business.
-**Highlights**
-- public marketing site and customer portal
-- admin dashboard for business operations
-- cashier / POS screens
-- built to drop straight into an MVC codebase
-### WalletWeave Dashboard
-[![Repo](https://img.shields.io/badge/Repository-Open-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/Ayomide16102009/my-figma-app)
-[![Stack](https://img.shields.io/badge/Stack-Admin%20Dashboard%20UI-58A6FF?style=flat-square)](https://wallet-weave.netlify.app/)
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏦 WalletWeave Clone
+`Production` · `Fintech`
+
+Wallet Weave is a digital wallet platform for managing users’ wallets and financial activity.
+`Typescript` `Tailwind/css` `Peact` `Next.js`
 [![Live Demo](https://img.shields.io/badge/Live-Demo-16A34A?style=flat-square&logo=netlify&logoColor=white)](https://wallet-weave.netlify.app/)
-An admin dashboard UI for a digital wallet product.
-**Highlights**
-- app shell with search header and sidebar navigation
-- analytics cards and charts
-- structured, integration-ready layout
+
+</td>
+<td width="50%" valign="top">
+
+</table>
+
+<!-- ### 🛒 GrowthGIA: E Commerce Platform
+`Production` · `E commerce`
+
+Modular monolith over **Commerce, Identity and Logistics** with **25+ REST APIs**, ACID transactions and architecture fitness tests. Redis TTL caching cut DB round trips by **~60%** at peak.
+
+`.NET 10` `PostgreSQL` `Redis` `DDD` `Vertical Slice`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top"> --!>
+
+<!-- <sub>More builds: [MediVoice](https://github.com/YastecHub/medi-voice) (healthcare language bridge) · [Paystack × ASP.NET Core](https://github.com/YastecHub/PayStackImplementationTesting) (end to end payment integration)</sub> -->
 
 ---
 
-## Professional Experience
+## 🧬 Career Log
 
-### WhitteIntel Limited
-**Frontend Developer**  
-`2025 - Present`
-- Building responsive product interfaces with `React` and `Next.js`
-- Developing dashboard experiences and auth flows for client-facing products
-- Working with `Flutter` for cross-platform mobile interfaces
+```text
+$ git log --oneline --graph yasir/career
+
+* 2025 - present        Software Engineer        @ Whitteintel Limited         ·
+
+```
+
 ---
 
-## What I Bring
+## 👨‍💻What I Bring
 
 - frontend-focused engineering mindset
 - strong interest in design systems and component architecture
 - practical experience building dashboards, auth flows, and marketing sites
 - ability to ship pages that are ready for real integration, not just demo screens
 - comfort working across web and mobile (`React` / `Next.js` and `Flutter`)
+- Building responsive product interfaces with `React` and `Next.js`
+- Developing dashboard experiences and auth flows for client-facing products
+- Working with `Flutter` for cross-platform mobile interfaces
 
 ---
 
-## GitHub Stats
+## 📊 GitHub Stats
 
 ![](https://github-readme-stats.shion.dev/api?username=Ayomide16102009&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=Ayomide16102009&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ayomide16102009&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ayomide16102009&bg_color=0D1117&color=C9D1D9&line=10B981&point=FFFFFF&area=true&area_color=10B981&hide_border=true&custom_title=Contribution%20pulse" width="100%" alt="Contribution graph"/>
+
 ---
 
-## Current Focus
+## 👩🏿‍💻 Current Focus
 
 - deepening frontend architecture and design-system skills
 - building production-style dashboard and product UI
@@ -120,21 +137,11 @@ An admin dashboard UI for a digital wallet product.
 
 ---
 
-## Connect
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Habeebullah%20Owoyemi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/habeebullah-owoyemi001)
-[![Email](https://img.shields.io/badge/Email-habeebullahayomide20@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:habeebullahayomide20@gmail.com)
+<a href="mailto:habeebullahayomide20@gmail.com"><img src="https://img.shields.io/badge/Email-habeebullahayomide20@gmail.com-10B981?style=for-the-badge&logo=gmail&logoColor=white&labelColor=062A1F"/></a>
+
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:10B981,50:0B3D2E,100:062A1F&height=120&section=footer" width="100%"/>
 
 </div>
-
----
-
-<div align="center">
-
-**Frontend Developer | React & Next.js | Flutter | Building interfaces that feel production-ready**
-
-</div> 
-
-
