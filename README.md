@@ -6,8 +6,6 @@
   I design and build clean, high-performing interfaces for web and product dashboards — from marketing sites to full admin experiences.
 </p>
 
-<a href="https://linkedin.com/in/yasir-oyebo0"
-
 <a href="https://coming-soon"><img src="https://img.shields.io/badge/Portfolio-dev__ayomide-10B981?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=062A1F"/></a>
 <a href="https://www.linkedin.com/in/dev-ayomide0"><img src="https://img.shields.io/badge/LinkedIn-habeebullah--owoyemi-10B981?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=062A1F"/></a>
 <a href="https://x.com/HAyomide27423"><img src="https://img.shields.io/badge/X-@dev__ayomide-10B981?style=for-the-badge&logo=x&logoColor=white&labelColor=062A1F"/></a>
